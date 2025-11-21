@@ -1,0 +1,10 @@
+echo "*.pkl
+*.csv
+*.pt
+*.joblib
+*.h5
+models/
+data/" > .gitignore
+venv/
+best_lgbm_model.pkl
+onehot_encoder.pkl
